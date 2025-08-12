@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px 0;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .gallery-item {
+            margin: 10px;
+            text-align: center;
+        }
+
+        .gallery-item img {
+            max-width: 300px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+        }
+
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+
+        .caption {
+            margin-top: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>
+            Apna ecom app bana raha hoon... Please follow kar lena Insta pe 
+            <a href="https://www.instagram.com/dayly_buy/" target="_blank" style="color: #ffd700; text-decoration: underline;">
+                @dayly_buy
+            </a>
+            , support milega page grow karne me
+        </p>
+    </header>
+
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="images/1.png" alt="Image 1">
+            <div class="caption">1</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/2.png" alt="Image 2">
+            <div class="caption">2</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/3.png" alt="Image 3">
+            <div class="caption">3</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/4.png" alt="Image 4">
+            <div class="caption">4</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/5.png" alt="Image 5">
+            <div class="caption">5</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/6.png" alt="Image 6">
+            <div class="caption">6</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/7.png" alt="Image 7">
+            <div class="caption">7</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/8.png" alt="Image 8">
+            <div class="caption">8</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/9.png" alt="Image 9">
+            <div class="caption">9</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/10.png" alt="Image 10">
+            <div class="caption">10</div>
+        </div>
+        <div class="gallery-item">
+            <img src="images/11.png" alt="Image 11">
+            <div class="caption">11</div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 My Image Gallery | Hosted on GitHub Pages
+    </footer>
+
+</body>
+</html>
